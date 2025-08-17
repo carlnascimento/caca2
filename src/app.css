@@ -1,0 +1,181 @@
+/* src/app.css */
+body {
+  color: white;
+  font-family: ubuntu;
+  background-color: white;
+  text-align: center;
+
+  background-image: url("fundo.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+h3 {
+  float: left;
+}
+
+button {
+  background-color: orange;
+  color: black;
+  border: 2px solid black;
+  border-radius: 25px;
+  width: 160px;
+  height: 50px;
+  text-align: center;
+  font-size: 16px;
+  white-space: nowrap;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: sans-serif;
+}
+
+button:hover {
+  background-color: beige;
+}
+
+@font-face {
+  font-family: "Choko";
+  src: url("/fonts/Choko.ttf") format("truetype");
+}
+
+h1 {
+  font-family: "Choko", sans-serif;
+  font-size: 4rem;
+  color: orange;
+  margin-top: 30px;
+}
+
+h1 img {
+  float: right;
+  height: 75px;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table.caca-palavras {
+  margin: auto;
+  border-collapse: collapse;
+  background-color: yellow;
+}
+
+table.caca-palavras td {
+  border: 1px solid black;
+  width: 32px;
+  height: 32px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+}
+
+table.caca-palavras td.selected {
+  background-color: green;
+  color: white;
+}
+
+.participantes-tabela img {
+  width: 150px;
+  height: auto;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.about-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-if {
+  height: 80px;
+  width: auto;
+}
+
+.tabelas-wrapper {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.participantes-tabela {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 400px;
+}
+
+.participantes-tabela td {
+  padding: 8px;
+  vertical-align: middle;
+  border-bottom: 1px solid #ccc;
+}
+
+.participantes-tabela img {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.botao2 h3 {
+  background-color: orange;
+  color: black;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px 20px;
+  text-align: left;
+  font-size: 16px;
+  font-family: sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+  line-height: 30px;
+  margin: 0;
+}
+
+/* 💠 Glass Effect (estilo Windows 7 Aero) */
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+/* Opcional: estilo glass também no título */
+h1.glass {
+  display: inline-block;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+
+/* Sombra para melhorar a legibilidade */
+  text-shadow:
+    2px 2px 3px black,
+    -2px -2px 3px black,
+    2px -2px 3px black,
+    -2px 2px 3px black;
+}
+
